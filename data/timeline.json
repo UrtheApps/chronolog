@@ -1,0 +1,2064 @@
+[
+ {
+  "year": "2151–2152",
+  "series": "ENT",
+  "label": "Season 1",
+  "items": [
+   "ENT-1-1",
+   "ENT-1-3",
+   "ENT-1-4",
+   "ENT-1-5",
+   "ENT-1-6",
+   "ENT-1-7",
+   "ENT-1-8",
+   "ENT-1-9",
+   "ENT-1-10",
+   "ENT-1-11",
+   "ENT-1-12",
+   "ENT-1-13",
+   "ENT-1-14",
+   "ENT-1-15",
+   "ENT-1-16",
+   "ENT-1-17",
+   "ENT-1-18",
+   "ENT-1-19",
+   "ENT-1-20",
+   "ENT-1-21",
+   "ENT-1-22",
+   "ENT-1-23",
+   "ENT-1-24",
+   "ENT-1-25",
+   "ENT-1-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2152–2153",
+  "series": "ENT",
+  "label": "Season 2",
+  "items": [
+   "ENT-2-1",
+   "ENT-2-2",
+   "ENT-2-3",
+   "ENT-2-4",
+   "ENT-2-5",
+   "ENT-2-6",
+   "ENT-2-7",
+   "ENT-2-8",
+   "ENT-2-9",
+   "ENT-2-10",
+   "ENT-2-11",
+   "ENT-2-12",
+   "ENT-2-13",
+   "ENT-2-14",
+   "ENT-2-15",
+   "ENT-2-16",
+   "ENT-2-17",
+   "ENT-2-18",
+   "ENT-2-19",
+   "ENT-2-20",
+   "ENT-2-21",
+   "ENT-2-22",
+   "ENT-2-23",
+   "ENT-2-24",
+   "ENT-2-25",
+   "ENT-2-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2153–2154",
+  "series": "ENT",
+  "label": "Season 3",
+  "items": [
+   "ENT-3-1",
+   "ENT-3-2",
+   "ENT-3-3",
+   "ENT-3-4",
+   "ENT-3-5",
+   "ENT-3-6",
+   "ENT-3-7",
+   "ENT-3-8",
+   "ENT-3-9",
+   "ENT-3-10",
+   "ENT-3-11",
+   "ENT-3-12",
+   "ENT-3-13",
+   "ENT-3-14",
+   "ENT-3-15",
+   "ENT-3-16",
+   "ENT-3-17",
+   "ENT-3-18",
+   "ENT-3-19",
+   "ENT-3-20",
+   "ENT-3-21",
+   "ENT-3-22",
+   "ENT-3-23",
+   "ENT-3-24"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2154–2155",
+  "series": "ENT",
+  "label": "Season 4, episodes 1–21",
+  "items": [
+   "ENT-4-1",
+   "ENT-4-2",
+   "ENT-4-3",
+   "ENT-4-4",
+   "ENT-4-5",
+   "ENT-4-6",
+   "ENT-4-7",
+   "ENT-4-8",
+   "ENT-4-9",
+   "ENT-4-10",
+   "ENT-4-11",
+   "ENT-4-12",
+   "ENT-4-13",
+   "ENT-4-14",
+   "ENT-4-15",
+   "ENT-4-16",
+   "ENT-4-17",
+   "ENT-4-18",
+   "ENT-4-19",
+   "ENT-4-20",
+   "ENT-4-21"
+  ],
+  "note": "Stop before the series finale. It comes later, in 2370."
+ },
+ {
+  "year": "2254",
+  "series": "TOS",
+  "label": "Pilot",
+  "items": [
+   "TOS-0-1"
+  ],
+  "note": "The original, unaired pilot. Streaming services list it with Season 1 or as an extra."
+ },
+ {
+  "year": "2256–2257",
+  "series": "DIS",
+  "label": "Season 1",
+  "items": [
+   "DIS-1-1",
+   "DIS-1-2",
+   "DIS-1-3",
+   "DIS-1-4",
+   "DIS-1-5",
+   "DIS-1-6",
+   "DIS-1-7",
+   "DIS-1-8",
+   "DIS-1-9",
+   "DIS-1-10",
+   "DIS-1-11",
+   "DIS-1-12",
+   "DIS-1-13",
+   "DIS-1-14",
+   "DIS-1-15"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2257–2258",
+  "series": "DIS",
+  "label": "Season 2",
+  "items": [
+   "DIS-2-1",
+   "DIS-2-2",
+   "DIS-2-3",
+   "DIS-2-4",
+   "DIS-2-5",
+   "DIS-2-6",
+   "DIS-2-7",
+   "DIS-2-8",
+   "DIS-2-9",
+   "DIS-2-10",
+   "DIS-2-11",
+   "DIS-2-12",
+   "DIS-2-13",
+   "DIS-2-14"
+  ],
+  "note": "Stop here. Seasons 3–5 take place in the 32nd century."
+ },
+ {
+  "year": "2259",
+  "series": "SNW",
+  "label": "Season 1",
+  "items": [
+   "SNW-1-1",
+   "SNW-1-2",
+   "SNW-1-3",
+   "SNW-1-4",
+   "SNW-1-5",
+   "SNW-1-6",
+   "SNW-1-7",
+   "SNW-1-8",
+   "SNW-1-9",
+   "SNW-1-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2259",
+  "series": "SNW",
+  "label": "Season 2",
+  "items": [
+   "SNW-2-1",
+   "SNW-2-2",
+   "SNW-2-3",
+   "SNW-2-4",
+   "SNW-2-5",
+   "SNW-2-6",
+   "SNW-2-7",
+   "SNW-2-8",
+   "SNW-2-9",
+   "SNW-2-10"
+  ],
+  "note": "Episode 7 is a Lower Decks crossover. It stays here because the Enterprise crew are living it now."
+ },
+ {
+  "year": "2261",
+  "series": "SNW",
+  "label": "Season 3",
+  "items": [
+   "SNW-3-1",
+   "SNW-3-2",
+   "SNW-3-3",
+   "SNW-3-4",
+   "SNW-3-5",
+   "SNW-3-6",
+   "SNW-3-7",
+   "SNW-3-8",
+   "SNW-3-9",
+   "SNW-3-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2262",
+  "series": "SNW",
+  "label": "Season 4",
+  "items": [
+   "SNW-4-1",
+   "SNW-4-2",
+   "SNW-4-3",
+   "SNW-4-4",
+   "SNW-4-5",
+   "SNW-4-6",
+   "SNW-4-7",
+   "SNW-4-8",
+   "SNW-4-9",
+   "SNW-4-10"
+  ],
+  "note": "Season 5, the last, slots in right after this when it arrives."
+ },
+ {
+  "year": "2265–2267",
+  "series": "TOS",
+  "label": "Season 1",
+  "items": [
+   "TOS-1-3",
+   "TOS-1-10",
+   "TOS-1-6",
+   "TOS-1-5",
+   "TOS-1-1",
+   "TOS-1-4",
+   "TOS-1-2",
+   "TOS-1-14",
+   "TOS-1-7",
+   "TOS-1-9",
+   "TOS-1-8",
+   "TOS-1-13",
+   "TOS-1-16",
+   "TOS-1-20",
+   "TOS-1-11",
+   "TOS-1-12",
+   "TOS-1-15",
+   "TOS-1-17",
+   "TOS-1-18",
+   "TOS-1-27",
+   "TOS-1-19",
+   "TOS-1-21",
+   "TOS-1-23",
+   "TOS-1-22",
+   "TOS-1-24",
+   "TOS-1-25",
+   "TOS-1-26",
+   "TOS-1-28",
+   "TOS-1-29"
+  ],
+  "note": "Watch in production order, which fits the story better than broadcast order. The episodes below are already in that order."
+ },
+ {
+  "year": "2267–2268",
+  "series": "TOS",
+  "label": "Season 2",
+  "items": [
+   "TOS-2-7",
+   "TOS-2-9",
+   "TOS-2-11",
+   "TOS-2-2",
+   "TOS-2-1",
+   "TOS-2-6",
+   "TOS-2-14",
+   "TOS-2-3",
+   "TOS-2-5",
+   "TOS-2-4",
+   "TOS-2-12",
+   "TOS-2-8",
+   "TOS-2-15",
+   "TOS-2-25",
+   "TOS-2-10",
+   "TOS-2-19",
+   "TOS-2-16",
+   "TOS-2-13",
+   "TOS-2-18",
+   "TOS-2-17",
+   "TOS-2-22",
+   "TOS-2-20",
+   "TOS-2-21",
+   "TOS-2-24",
+   "TOS-2-23",
+   "TOS-2-26"
+  ],
+  "note": "Listed in production order, which fits the story better than broadcast order."
+ },
+ {
+  "year": "2268–2269",
+  "series": "TOS",
+  "label": "Season 3",
+  "items": [
+   "TOS-3-6",
+   "TOS-3-13",
+   "TOS-3-3",
+   "TOS-3-2",
+   "TOS-3-4",
+   "TOS-3-1",
+   "TOS-3-5",
+   "TOS-3-12",
+   "TOS-3-9",
+   "TOS-3-8",
+   "TOS-3-7",
+   "TOS-3-10",
+   "TOS-3-11",
+   "TOS-3-17",
+   "TOS-3-15",
+   "TOS-3-14",
+   "TOS-3-16",
+   "TOS-3-18",
+   "TOS-3-21",
+   "TOS-3-20",
+   "TOS-3-19",
+   "TOS-3-22",
+   "TOS-3-23",
+   "TOS-3-24"
+  ],
+  "note": "Listed in production order, which fits the story better than broadcast order."
+ },
+ {
+  "year": "2269–2270",
+  "series": "TAS",
+  "label": "Season 1",
+  "items": [
+   "TAS-1-1",
+   "TAS-1-2",
+   "TAS-1-3",
+   "TAS-1-4",
+   "TAS-1-5",
+   "TAS-1-6",
+   "TAS-1-7",
+   "TAS-1-8",
+   "TAS-1-9",
+   "TAS-1-10",
+   "TAS-1-11",
+   "TAS-1-12",
+   "TAS-1-13",
+   "TAS-1-14",
+   "TAS-1-15",
+   "TAS-1-16"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2270",
+  "series": "TAS",
+  "label": "Season 2",
+  "items": [
+   "TAS-2-1",
+   "TAS-2-2",
+   "TAS-2-3",
+   "TAS-2-4",
+   "TAS-2-5",
+   "TAS-2-6"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2273",
+  "kind": "movie",
+  "items": [
+   "MOV-1"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2285",
+  "kind": "movie",
+  "items": [
+   "MOV-2"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2285",
+  "kind": "movie",
+  "items": [
+   "MOV-3"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2286",
+  "kind": "movie",
+  "items": [
+   "MOV-4"
+  ],
+  "note": "Placed by when the crew leave, not by the year they visit."
+ },
+ {
+  "year": "2287",
+  "kind": "movie",
+  "items": [
+   "MOV-5"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2293",
+  "kind": "movie",
+  "items": [
+   "MOV-6"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2324",
+  "kind": "movie",
+  "items": [
+   "MOV-7"
+  ],
+  "note": "Streaming movie. Its lead character comes from Discovery, so you will meet her there first."
+ },
+ {
+  "year": "2364",
+  "series": "TNG",
+  "label": "Season 1",
+  "items": [
+   "TNG-1-1",
+   "TNG-1-3",
+   "TNG-1-4",
+   "TNG-1-5",
+   "TNG-1-6",
+   "TNG-1-7",
+   "TNG-1-8",
+   "TNG-1-9",
+   "TNG-1-10",
+   "TNG-1-11",
+   "TNG-1-12",
+   "TNG-1-13",
+   "TNG-1-14",
+   "TNG-1-15",
+   "TNG-1-16",
+   "TNG-1-17",
+   "TNG-1-18",
+   "TNG-1-19",
+   "TNG-1-20",
+   "TNG-1-21",
+   "TNG-1-22",
+   "TNG-1-23",
+   "TNG-1-24",
+   "TNG-1-25",
+   "TNG-1-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2365",
+  "series": "TNG",
+  "label": "Season 2",
+  "items": [
+   "TNG-2-1",
+   "TNG-2-2",
+   "TNG-2-3",
+   "TNG-2-4",
+   "TNG-2-5",
+   "TNG-2-6",
+   "TNG-2-7",
+   "TNG-2-8",
+   "TNG-2-9",
+   "TNG-2-10",
+   "TNG-2-11",
+   "TNG-2-12",
+   "TNG-2-13",
+   "TNG-2-14",
+   "TNG-2-15",
+   "TNG-2-16",
+   "TNG-2-17",
+   "TNG-2-18",
+   "TNG-2-19",
+   "TNG-2-20",
+   "TNG-2-21",
+   "TNG-2-22"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2366",
+  "series": "TNG",
+  "label": "Season 3",
+  "items": [
+   "TNG-3-1",
+   "TNG-3-2",
+   "TNG-3-3",
+   "TNG-3-4",
+   "TNG-3-5",
+   "TNG-3-6",
+   "TNG-3-7",
+   "TNG-3-8",
+   "TNG-3-9",
+   "TNG-3-10",
+   "TNG-3-11",
+   "TNG-3-12",
+   "TNG-3-13",
+   "TNG-3-14",
+   "TNG-3-15",
+   "TNG-3-16",
+   "TNG-3-17",
+   "TNG-3-18",
+   "TNG-3-19",
+   "TNG-3-20",
+   "TNG-3-21",
+   "TNG-3-22",
+   "TNG-3-23",
+   "TNG-3-24",
+   "TNG-3-25",
+   "TNG-3-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2367",
+  "series": "TNG",
+  "label": "Season 4",
+  "items": [
+   "TNG-4-1",
+   "TNG-4-2",
+   "TNG-4-3",
+   "TNG-4-4",
+   "TNG-4-5",
+   "TNG-4-6",
+   "TNG-4-7",
+   "TNG-4-8",
+   "TNG-4-9",
+   "TNG-4-10",
+   "TNG-4-11",
+   "TNG-4-12",
+   "TNG-4-13",
+   "TNG-4-14",
+   "TNG-4-15",
+   "TNG-4-16",
+   "TNG-4-17",
+   "TNG-4-18",
+   "TNG-4-19",
+   "TNG-4-20",
+   "TNG-4-21",
+   "TNG-4-22",
+   "TNG-4-23",
+   "TNG-4-24",
+   "TNG-4-25",
+   "TNG-4-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2368",
+  "series": "TNG",
+  "label": "Season 5",
+  "items": [
+   "TNG-5-1",
+   "TNG-5-2",
+   "TNG-5-3",
+   "TNG-5-4",
+   "TNG-5-5",
+   "TNG-5-6",
+   "TNG-5-7",
+   "TNG-5-8",
+   "TNG-5-9",
+   "TNG-5-10",
+   "TNG-5-11",
+   "TNG-5-12",
+   "TNG-5-13",
+   "TNG-5-14",
+   "TNG-5-15",
+   "TNG-5-16",
+   "TNG-5-17",
+   "TNG-5-18",
+   "TNG-5-19",
+   "TNG-5-20",
+   "TNG-5-21",
+   "TNG-5-22",
+   "TNG-5-23",
+   "TNG-5-24",
+   "TNG-5-25",
+   "TNG-5-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "TNG",
+  "label": "Season 6, episodes 1–11",
+  "items": [
+   "TNG-6-1",
+   "TNG-6-2",
+   "TNG-6-3",
+   "TNG-6-4",
+   "TNG-6-5",
+   "TNG-6-6",
+   "TNG-6-7",
+   "TNG-6-8",
+   "TNG-6-9",
+   "TNG-6-10",
+   "TNG-6-11"
+  ],
+  "note": "The next stop introduces Deep Space Nine."
+ },
+ {
+  "year": "2369",
+  "series": "DS9",
+  "label": "Season 1, episodes 1–6",
+  "items": [
+   "DS9-1-1",
+   "DS9-1-3",
+   "DS9-1-4",
+   "DS9-1-5",
+   "DS9-1-6"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "TNG",
+  "label": "Season 6, episodes 12–15",
+  "items": [
+   "TNG-6-12",
+   "TNG-6-13",
+   "TNG-6-14",
+   "TNG-6-15"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "DS9",
+  "label": "Season 1, episodes 7–10",
+  "items": [
+   "DS9-1-7",
+   "DS9-1-8",
+   "DS9-1-9",
+   "DS9-1-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "TNG",
+  "label": "Season 6, episodes 16–20",
+  "items": [
+   "TNG-6-16",
+   "TNG-6-17",
+   "TNG-6-18",
+   "TNG-6-19",
+   "TNG-6-20"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "DS9",
+  "label": "Season 1, episodes 11–15",
+  "items": [
+   "DS9-1-11",
+   "DS9-1-12",
+   "DS9-1-13",
+   "DS9-1-14",
+   "DS9-1-15"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "TNG",
+  "label": "Season 6, episodes 21–23",
+  "items": [
+   "TNG-6-21",
+   "TNG-6-22",
+   "TNG-6-23"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "DS9",
+  "label": "Season 1, episodes 16–20",
+  "items": [
+   "DS9-1-16",
+   "DS9-1-17",
+   "DS9-1-18",
+   "DS9-1-19",
+   "DS9-1-20"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2369",
+  "series": "TNG",
+  "label": "Season 6, episodes 24–26",
+  "items": [
+   "TNG-6-24",
+   "TNG-6-25",
+   "TNG-6-26"
+  ],
+  "note": "Cliffhanger, resolved in the next stop."
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 1–2",
+  "items": [
+   "TNG-7-1",
+   "TNG-7-2"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 1–3",
+  "items": [
+   "DS9-2-1",
+   "DS9-2-2",
+   "DS9-2-3"
+  ],
+  "note": "A three-part story."
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 3–5",
+  "items": [
+   "TNG-7-3",
+   "TNG-7-4",
+   "TNG-7-5"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 4–7",
+  "items": [
+   "DS9-2-4",
+   "DS9-2-5",
+   "DS9-2-6",
+   "DS9-2-7"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 6–9",
+  "items": [
+   "TNG-7-6",
+   "TNG-7-7",
+   "TNG-7-8",
+   "TNG-7-9"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 8–11",
+  "items": [
+   "DS9-2-8",
+   "DS9-2-9",
+   "DS9-2-10",
+   "DS9-2-11"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 10–12",
+  "items": [
+   "TNG-7-10",
+   "TNG-7-11",
+   "TNG-7-12"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "ENT",
+  "label": "Season 4, episode 22",
+  "items": [
+   "ENT-4-22"
+  ],
+  "note": "Enterprise finale. Its framing story takes place aboard the Enterprise-D during The Pegasus. Prefer closure? Watch it after Terra Prime instead."
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 12–13",
+  "items": [
+   "DS9-2-12",
+   "DS9-2-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 13–15",
+  "items": [
+   "TNG-7-13",
+   "TNG-7-14",
+   "TNG-7-15"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 14–17",
+  "items": [
+   "DS9-2-14",
+   "DS9-2-15",
+   "DS9-2-16",
+   "DS9-2-17"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 16–19",
+  "items": [
+   "TNG-7-16",
+   "TNG-7-17",
+   "TNG-7-18",
+   "TNG-7-19"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 18–19",
+  "items": [
+   "DS9-2-18",
+   "DS9-2-19"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 20–21",
+  "items": [
+   "TNG-7-20",
+   "TNG-7-21"
+  ],
+  "note": "Journey's End sets up the Maquis story in the next stop."
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 20–21",
+  "items": [
+   "DS9-2-20",
+   "DS9-2-21"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 22–23",
+  "items": [
+   "TNG-7-22",
+   "TNG-7-23"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 22–24",
+  "items": [
+   "DS9-2-22",
+   "DS9-2-23",
+   "DS9-2-24"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episode 24",
+  "items": [
+   "TNG-7-24"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "DS9",
+  "label": "Season 2, episodes 25–26",
+  "items": [
+   "DS9-2-25",
+   "DS9-2-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2370",
+  "series": "TNG",
+  "label": "Season 7, episodes 25–26",
+  "items": [
+   "TNG-7-25"
+  ],
+  "note": "Series finale."
+ },
+ {
+  "year": "2371",
+  "series": "DS9",
+  "label": "Season 3, episodes 1–7",
+  "items": [
+   "DS9-3-1",
+   "DS9-3-2",
+   "DS9-3-3",
+   "DS9-3-4",
+   "DS9-3-5",
+   "DS9-3-6",
+   "DS9-3-7"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 1, episodes 1–3",
+  "items": [
+   "VOY-1-1",
+   "VOY-1-3"
+  ],
+  "note": "Voyager departs from Deep Space Nine."
+ },
+ {
+  "year": "2371",
+  "series": "DS9",
+  "label": "Season 3, episodes 8–13",
+  "items": [
+   "DS9-3-8",
+   "DS9-3-9",
+   "DS9-3-10",
+   "DS9-3-11",
+   "DS9-3-12",
+   "DS9-3-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 1, episodes 4–6",
+  "items": [
+   "VOY-1-4",
+   "VOY-1-5",
+   "VOY-1-6"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "DS9",
+  "label": "Season 3, episodes 14–18",
+  "items": [
+   "DS9-3-14",
+   "DS9-3-15",
+   "DS9-3-16",
+   "DS9-3-17",
+   "DS9-3-18"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 1, episodes 7–8",
+  "items": [
+   "VOY-1-7",
+   "VOY-1-8"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "kind": "movie",
+  "items": [
+   "MOV-8"
+  ],
+  "note": "Opens with a prologue in 2293."
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 1, episodes 9–12",
+  "items": [
+   "VOY-1-9",
+   "VOY-1-10",
+   "VOY-1-11",
+   "VOY-1-12"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "DS9",
+  "label": "Season 3, episodes 19–21",
+  "items": [
+   "DS9-3-19",
+   "DS9-3-20",
+   "DS9-3-21"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 1, episodes 13–16",
+  "items": [
+   "VOY-1-13",
+   "VOY-1-14",
+   "VOY-1-15",
+   "VOY-1-16"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371",
+  "series": "VOY",
+  "label": "Season 2, episodes 3–4",
+  "items": [
+   "VOY-2-3",
+   "VOY-2-4"
+  ],
+  "note": "Out of broadcast order: both have earlier stardates than the Season 2 opener."
+ },
+ {
+  "year": "2371",
+  "series": "DS9",
+  "label": "Season 3, episodes 22–26",
+  "items": [
+   "DS9-3-22",
+   "DS9-3-23",
+   "DS9-3-24",
+   "DS9-3-25",
+   "DS9-3-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2371–2372",
+  "series": "VOY",
+  "label": "Season 2, episodes 1–2",
+  "items": [
+   "VOY-2-1",
+   "VOY-2-2"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "DS9",
+  "label": "Season 4, episodes 1–4",
+  "items": [
+   "DS9-4-1",
+   "DS9-4-3",
+   "DS9-4-4"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "VOY",
+  "label": "Season 2, episodes 5–8",
+  "items": [
+   "VOY-2-5",
+   "VOY-2-6",
+   "VOY-2-7",
+   "VOY-2-8"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "DS9",
+  "label": "Season 4, episodes 5–7",
+  "items": [
+   "DS9-4-5",
+   "DS9-4-6",
+   "DS9-4-7"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "VOY",
+  "label": "Season 2, episodes 9–13",
+  "items": [
+   "VOY-2-9",
+   "VOY-2-10",
+   "VOY-2-11",
+   "VOY-2-12",
+   "VOY-2-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "DS9",
+  "label": "Season 4, episodes 8–14",
+  "items": [
+   "DS9-4-8",
+   "DS9-4-9",
+   "DS9-4-10",
+   "DS9-4-11",
+   "DS9-4-12",
+   "DS9-4-13",
+   "DS9-4-14"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "VOY",
+  "label": "Season 2, episodes 14–21",
+  "items": [
+   "VOY-2-14",
+   "VOY-2-15",
+   "VOY-2-16",
+   "VOY-2-17",
+   "VOY-2-18",
+   "VOY-2-19",
+   "VOY-2-20",
+   "VOY-2-21"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "DS9",
+  "label": "Season 4, episodes 15–17",
+  "items": [
+   "DS9-4-15",
+   "DS9-4-16",
+   "DS9-4-17"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "VOY",
+  "label": "Season 2, episodes 22–25",
+  "items": [
+   "VOY-2-22",
+   "VOY-2-23",
+   "VOY-2-24",
+   "VOY-2-25"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "DS9",
+  "label": "Season 4, episodes 18–26",
+  "items": [
+   "DS9-4-18",
+   "DS9-4-19",
+   "DS9-4-20",
+   "DS9-4-21",
+   "DS9-4-22",
+   "DS9-4-23",
+   "DS9-4-24",
+   "DS9-4-25",
+   "DS9-4-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2372",
+  "series": "VOY",
+  "label": "Season 2, episode 26",
+  "items": [
+   "VOY-2-26"
+  ],
+  "note": "Cliffhanger, resolved in the next stop."
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 1, 7, 5",
+  "items": [
+   "VOY-3-1",
+   "VOY-3-7",
+   "VOY-3-5"
+  ],
+  "note": "Out of broadcast order: Sacred Ground and False Profits have earlier stardates than episode 2."
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 1–5",
+  "items": [
+   "DS9-5-1",
+   "DS9-5-2",
+   "DS9-5-3",
+   "DS9-5-4",
+   "DS9-5-5"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 2–4, 6",
+  "items": [
+   "VOY-3-2",
+   "VOY-3-3",
+   "VOY-3-4",
+   "VOY-3-6"
+  ],
+  "note": "Skip episode 5. You have already seen it."
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 6–9",
+  "items": [
+   "DS9-5-6",
+   "DS9-5-7",
+   "DS9-5-8",
+   "DS9-5-9"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 8–11",
+  "items": [
+   "VOY-3-8",
+   "VOY-3-9",
+   "VOY-3-10",
+   "VOY-3-11"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "kind": "movie",
+  "items": [
+   "MOV-9"
+  ],
+  "note": "Its stardate is later, but Deep Space Nine refers back to the movie's events in episode 14, so it has to come first."
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 10–13",
+  "items": [
+   "DS9-5-10",
+   "DS9-5-11",
+   "DS9-5-12",
+   "DS9-5-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 12–16",
+  "items": [
+   "VOY-3-12",
+   "VOY-3-13",
+   "VOY-3-14",
+   "VOY-3-15",
+   "VOY-3-16"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 14–16",
+  "items": [
+   "DS9-5-14",
+   "DS9-5-15",
+   "DS9-5-16"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 17–20",
+  "items": [
+   "VOY-3-17",
+   "VOY-3-18",
+   "VOY-3-19",
+   "VOY-3-20"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 17–22",
+  "items": [
+   "DS9-5-17",
+   "DS9-5-18",
+   "DS9-5-19",
+   "DS9-5-20",
+   "DS9-5-21",
+   "DS9-5-22"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episodes 21–25",
+  "items": [
+   "VOY-3-21",
+   "VOY-3-22",
+   "VOY-3-23",
+   "VOY-3-24",
+   "VOY-3-25"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "DS9",
+  "label": "Season 5, episodes 23–26",
+  "items": [
+   "DS9-5-23",
+   "DS9-5-24",
+   "DS9-5-25",
+   "DS9-5-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2373",
+  "series": "VOY",
+  "label": "Season 3, episode 26",
+  "items": [
+   "VOY-3-26"
+  ],
+  "note": "Cliffhanger, resolved in the next stop."
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 1–4",
+  "items": [
+   "VOY-4-1",
+   "VOY-4-2",
+   "VOY-4-3",
+   "VOY-4-4"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 1–6",
+  "items": [
+   "DS9-6-1",
+   "DS9-6-2",
+   "DS9-6-3",
+   "DS9-6-4",
+   "DS9-6-5",
+   "DS9-6-6"
+  ],
+  "note": "One continuous story, so it is kept together."
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 5–7",
+  "items": [
+   "VOY-4-5",
+   "VOY-4-6",
+   "VOY-4-7"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 7–10",
+  "items": [
+   "DS9-6-7",
+   "DS9-6-8",
+   "DS9-6-9",
+   "DS9-6-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 8–11",
+  "items": [
+   "VOY-4-8",
+   "VOY-4-9",
+   "VOY-4-10",
+   "VOY-4-11"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 11–14",
+  "items": [
+   "DS9-6-11",
+   "DS9-6-12",
+   "DS9-6-13",
+   "DS9-6-14"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 12–15",
+  "items": [
+   "VOY-4-12",
+   "VOY-4-13",
+   "VOY-4-14",
+   "VOY-4-15"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 15–18",
+  "items": [
+   "DS9-6-15",
+   "DS9-6-16",
+   "DS9-6-17",
+   "DS9-6-18"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 16–19",
+  "items": [
+   "VOY-4-16",
+   "VOY-4-17",
+   "VOY-4-18",
+   "VOY-4-19"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 19–21",
+  "items": [
+   "DS9-6-19",
+   "DS9-6-20",
+   "DS9-6-21"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 20–22",
+  "items": [
+   "VOY-4-20",
+   "VOY-4-21",
+   "VOY-4-22"
+  ],
+  "note": "Skip episode 23, Living Witness. It comes much later."
+ },
+ {
+  "year": "2374",
+  "series": "DS9",
+  "label": "Season 6, episodes 22–26",
+  "items": [
+   "DS9-6-22",
+   "DS9-6-23",
+   "DS9-6-24",
+   "DS9-6-25",
+   "DS9-6-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2374",
+  "series": "VOY",
+  "label": "Season 4, episodes 24–26",
+  "items": [
+   "VOY-4-24",
+   "VOY-4-25",
+   "VOY-4-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "VOY",
+  "label": "Season 5, episodes 1–6",
+  "items": [
+   "VOY-5-1",
+   "VOY-5-2",
+   "VOY-5-3",
+   "VOY-5-4",
+   "VOY-5-5",
+   "VOY-5-6"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "DS9",
+  "label": "Season 7, episodes 1–5",
+  "items": [
+   "DS9-7-1",
+   "DS9-7-2",
+   "DS9-7-3",
+   "DS9-7-4",
+   "DS9-7-5"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "VOY",
+  "label": "Season 5, episodes 7–10",
+  "items": [
+   "VOY-5-7",
+   "VOY-5-8",
+   "VOY-5-9",
+   "VOY-5-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "DS9",
+  "label": "Season 7, episodes 6–10",
+  "items": [
+   "DS9-7-6",
+   "DS9-7-7",
+   "DS9-7-8",
+   "DS9-7-9",
+   "DS9-7-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "kind": "movie",
+  "items": [
+   "MOV-10"
+  ],
+  "note": "No firm date. Usually placed alongside It's Only a Paper Moon, an episode without Worf, who is in the movie."
+ },
+ {
+  "year": "2375",
+  "series": "VOY",
+  "label": "Season 5, episodes 11–14",
+  "items": [
+   "VOY-5-11",
+   "VOY-5-12",
+   "VOY-5-13",
+   "VOY-5-14"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "DS9",
+  "label": "Season 7, episodes 11–16",
+  "items": [
+   "DS9-7-11",
+   "DS9-7-12",
+   "DS9-7-13",
+   "DS9-7-14",
+   "DS9-7-15",
+   "DS9-7-16"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "VOY",
+  "label": "Season 5, episodes 15–22",
+  "items": [
+   "VOY-5-15",
+   "VOY-5-17",
+   "VOY-5-18",
+   "VOY-5-19",
+   "VOY-5-20",
+   "VOY-5-21",
+   "VOY-5-22"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2375",
+  "series": "DS9",
+  "label": "Season 7, episodes 17–26",
+  "items": [
+   "DS9-7-17",
+   "DS9-7-18",
+   "DS9-7-19",
+   "DS9-7-20",
+   "DS9-7-21",
+   "DS9-7-22",
+   "DS9-7-23",
+   "DS9-7-24",
+   "DS9-7-25"
+  ],
+  "note": "The final story arc, kept uninterrupted. Series finale."
+ },
+ {
+  "year": "2375",
+  "series": "VOY",
+  "label": "Season 5, episodes 23–26",
+  "items": [
+   "VOY-5-23",
+   "VOY-5-24",
+   "VOY-5-25",
+   "VOY-5-26"
+  ],
+  "note": "Cliffhanger, resolved in the next stop."
+ },
+ {
+  "year": "2376",
+  "series": "VOY",
+  "label": "Season 6",
+  "items": [
+   "VOY-6-1",
+   "VOY-6-2",
+   "VOY-6-3",
+   "VOY-6-4",
+   "VOY-6-5",
+   "VOY-6-6",
+   "VOY-6-7",
+   "VOY-6-8",
+   "VOY-6-9",
+   "VOY-6-10",
+   "VOY-6-11",
+   "VOY-6-12",
+   "VOY-6-13",
+   "VOY-6-14",
+   "VOY-6-15",
+   "VOY-6-16",
+   "VOY-6-17",
+   "VOY-6-18",
+   "VOY-6-19",
+   "VOY-6-20",
+   "VOY-6-21",
+   "VOY-6-22",
+   "VOY-6-23",
+   "VOY-6-24",
+   "VOY-6-25",
+   "VOY-6-26"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2377",
+  "series": "VOY",
+  "label": "Season 7, episodes 1, 3, 2",
+  "items": [
+   "VOY-7-1",
+   "VOY-7-3",
+   "VOY-7-2"
+  ],
+  "note": "Out of broadcast order: Imperfection shows the results of what happens in Drive."
+ },
+ {
+  "year": "2377–2378",
+  "series": "VOY",
+  "label": "Season 7, episodes 4–26",
+  "items": [
+   "VOY-7-4",
+   "VOY-7-5",
+   "VOY-7-6",
+   "VOY-7-7",
+   "VOY-7-8",
+   "VOY-7-9",
+   "VOY-7-11",
+   "VOY-7-12",
+   "VOY-7-13",
+   "VOY-7-14",
+   "VOY-7-15",
+   "VOY-7-16",
+   "VOY-7-17",
+   "VOY-7-18",
+   "VOY-7-19",
+   "VOY-7-20",
+   "VOY-7-21",
+   "VOY-7-22",
+   "VOY-7-23",
+   "VOY-7-24",
+   "VOY-7-25"
+  ],
+  "note": "Series finale."
+ },
+ {
+  "year": "2379",
+  "kind": "movie",
+  "items": [
+   "MOV-11"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2380",
+  "series": "LD",
+  "label": "Season 1",
+  "items": [
+   "LD-1-1",
+   "LD-1-2",
+   "LD-1-3",
+   "LD-1-4",
+   "LD-1-5",
+   "LD-1-6",
+   "LD-1-7",
+   "LD-1-8",
+   "LD-1-9",
+   "LD-1-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2381",
+  "series": "LD",
+  "label": "Season 2",
+  "items": [
+   "LD-2-1",
+   "LD-2-2",
+   "LD-2-3",
+   "LD-2-4",
+   "LD-2-5",
+   "LD-2-6",
+   "LD-2-7",
+   "LD-2-8",
+   "LD-2-9",
+   "LD-2-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2381",
+  "series": "LD",
+  "label": "Season 3",
+  "items": [
+   "LD-3-1",
+   "LD-3-2",
+   "LD-3-3",
+   "LD-3-4",
+   "LD-3-5",
+   "LD-3-6",
+   "LD-3-7",
+   "LD-3-8",
+   "LD-3-9",
+   "LD-3-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2381",
+  "series": "LD",
+  "label": "Season 4",
+  "items": [
+   "LD-4-1",
+   "LD-4-2",
+   "LD-4-3",
+   "LD-4-4",
+   "LD-4-5",
+   "LD-4-6",
+   "LD-4-7",
+   "LD-4-8",
+   "LD-4-9",
+   "LD-4-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2382",
+  "series": "LD",
+  "label": "Season 5",
+  "items": [
+   "LD-5-1",
+   "LD-5-2",
+   "LD-5-3",
+   "LD-5-4",
+   "LD-5-5",
+   "LD-5-6",
+   "LD-5-7",
+   "LD-5-8",
+   "LD-5-9",
+   "LD-5-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2383–2384",
+  "series": "PRO",
+  "label": "Season 1",
+  "items": [
+   "PRO-1-1",
+   "PRO-1-3",
+   "PRO-1-4",
+   "PRO-1-5",
+   "PRO-1-6",
+   "PRO-1-7",
+   "PRO-1-8",
+   "PRO-1-9",
+   "PRO-1-10",
+   "PRO-1-11",
+   "PRO-1-12",
+   "PRO-1-13",
+   "PRO-1-14",
+   "PRO-1-15",
+   "PRO-1-16",
+   "PRO-1-17",
+   "PRO-1-18",
+   "PRO-1-19",
+   "PRO-1-20"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2384–2385",
+  "series": "PRO",
+  "label": "Season 2",
+  "items": [
+   "PRO-2-1",
+   "PRO-2-2",
+   "PRO-2-3",
+   "PRO-2-4",
+   "PRO-2-5",
+   "PRO-2-6",
+   "PRO-2-7",
+   "PRO-2-8",
+   "PRO-2-9",
+   "PRO-2-10",
+   "PRO-2-11",
+   "PRO-2-12",
+   "PRO-2-13",
+   "PRO-2-14",
+   "PRO-2-15",
+   "PRO-2-16",
+   "PRO-2-17",
+   "PRO-2-18",
+   "PRO-2-19",
+   "PRO-2-20"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2387 → 2258",
+  "kind": "movie",
+  "items": [
+   "MOV-12"
+  ],
+  "note": "Kelvin timeline. Placed here because the event that creates the alternate timeline happens in 2387. Most of the movie is set in 2258."
+ },
+ {
+  "year": "2259–2260",
+  "kind": "movie",
+  "items": [
+   "MOV-13"
+  ],
+  "note": "Kelvin timeline."
+ },
+ {
+  "year": "2263",
+  "kind": "movie",
+  "items": [
+   "MOV-14"
+  ],
+  "note": "Kelvin timeline."
+ },
+ {
+  "year": "2399",
+  "series": "PIC",
+  "label": "Season 1",
+  "items": [
+   "PIC-1-1",
+   "PIC-1-2",
+   "PIC-1-3",
+   "PIC-1-4",
+   "PIC-1-5",
+   "PIC-1-6",
+   "PIC-1-7",
+   "PIC-1-8",
+   "PIC-1-9",
+   "PIC-1-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2401",
+  "series": "PIC",
+  "label": "Season 2",
+  "items": [
+   "PIC-2-1",
+   "PIC-2-2",
+   "PIC-2-3",
+   "PIC-2-4",
+   "PIC-2-5",
+   "PIC-2-6",
+   "PIC-2-7",
+   "PIC-2-8",
+   "PIC-2-9",
+   "PIC-2-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "2401",
+  "series": "PIC",
+  "label": "Season 3",
+  "items": [
+   "PIC-3-1",
+   "PIC-3-2",
+   "PIC-3-3",
+   "PIC-3-4",
+   "PIC-3-5",
+   "PIC-3-6",
+   "PIC-3-7",
+   "PIC-3-8",
+   "PIC-3-9",
+   "PIC-3-10"
+  ],
+  "note": ""
+ },
+ {
+  "year": "c. 3074",
+  "series": "VOY",
+  "label": "Season 4, episode 23",
+  "items": [
+   "VOY-4-23"
+  ],
+  "note": "Takes place about 700 years after the rest of Voyager. Can also be watched in its Season 4 slot."
+ },
+ {
+  "year": "3188–3189",
+  "series": "DIS",
+  "label": "Season 3",
+  "items": [
+   "DIS-3-1",
+   "DIS-3-2",
+   "DIS-3-3",
+   "DIS-3-4",
+   "DIS-3-5",
+   "DIS-3-6",
+   "DIS-3-7",
+   "DIS-3-8",
+   "DIS-3-9",
+   "DIS-3-10",
+   "DIS-3-11",
+   "DIS-3-12",
+   "DIS-3-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "3190",
+  "series": "DIS",
+  "label": "Season 4",
+  "items": [
+   "DIS-4-1",
+   "DIS-4-2",
+   "DIS-4-3",
+   "DIS-4-4",
+   "DIS-4-5",
+   "DIS-4-6",
+   "DIS-4-7",
+   "DIS-4-8",
+   "DIS-4-9",
+   "DIS-4-10",
+   "DIS-4-11",
+   "DIS-4-12",
+   "DIS-4-13"
+  ],
+  "note": ""
+ },
+ {
+  "year": "3191",
+  "series": "DIS",
+  "label": "Season 5",
+  "items": [
+   "DIS-5-1",
+   "DIS-5-2",
+   "DIS-5-3",
+   "DIS-5-4",
+   "DIS-5-5",
+   "DIS-5-6",
+   "DIS-5-7",
+   "DIS-5-8",
+   "DIS-5-9",
+   "DIS-5-10"
+  ],
+  "note": "The last few minutes jump decades ahead, past Starfleet Academy."
+ },
+ {
+  "year": "3195",
+  "series": "SFA",
+  "label": "Season 1",
+  "items": [
+   "SFA-1-1",
+   "SFA-1-2",
+   "SFA-1-3",
+   "SFA-1-4",
+   "SFA-1-5",
+   "SFA-1-6",
+   "SFA-1-7",
+   "SFA-1-8",
+   "SFA-1-9",
+   "SFA-1-10"
+  ],
+  "note": "Season 2, the last, follows this."
+ }
+]

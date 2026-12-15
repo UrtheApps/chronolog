@@ -1,0 +1,32 @@
+name: Build APK
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+      - name: Check the episode data
+        run: |
+          python3 tools/build_catalog.py
+          git diff --exit-code app/src/main/assets/catalog.js
+      - name: Test the progress logic
+        run: node --test tools/model.test.js
+      - name: Build
+        run: ./gradlew --no-daemon assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chronolog-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
