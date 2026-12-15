@@ -15,6 +15,12 @@ test("totals match the watch list", () => {
   assert.deepEqual(totals, { ENT: 98, DIS: 65, SNW: 40, TOS: 80, TAS: 22, TNG: 178, DS9: 176, VOY: 172, LD: 50, PRO: 40, PIC: 30, SFA: 10, MOV: 14 });
 });
 
+test("every entry has a short synopsis", () => {
+  const ids = createModel(catalog).order;
+  assert.deepEqual(ids.filter(id => !catalog.synopses[id]), []);
+  assert.deepEqual(ids.filter(id => catalog.synopses[id].length > 200), []);
+});
+
 test("percentages round down and never hide progress", () => {
   assert.equal(percent({ done: 0, total: 975 }, 1), "0%");
   assert.equal(percent({ done: 1, total: 975 }, 1), "0.1%");

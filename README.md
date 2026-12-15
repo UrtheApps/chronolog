@@ -3,7 +3,7 @@
 An Android app for watching all of Star Trek in the order it happens: 961 episodes and 14 movies, split into 139 stops.
 
 - **Progress** shows the percentage watched overall and for each series, plus what to watch next. The chart plots every stop as a star on one course, which lights up as you go.
-- **Series** opens each season and lists every episode to tick off.
+- **Series** opens each season and lists every episode to tick off. The arrow on each row opens a short, spoiler-free synopsis.
 - **Timeline** lists every stop in story order, with notes where the order departs from how it aired.
 
 It works offline, asks for no permissions and has no accounts or ads. Progress is stored on the phone and included in Android's own backup when that is turned on.
@@ -27,13 +27,14 @@ The screens are HTML, CSS and JavaScript bundled in the app (`app/src/main/asset
 | --- | --- |
 | `data/titles.json` | Every series, season, episode and movie |
 | `data/timeline.json` | The watch order, with notes |
-| `tools/build_catalog.py` | Checks both files and writes `catalog.js` for the app |
+| `data/synopses.json` | One short synopsis for every episode and movie, written for this app |
+| `tools/build_catalog.py` | Checks these files and writes `catalog.js` for the app |
 | `tools/model.test.js` | Tests for the percentages and watch order |
 
 ## Add a new season
 
-1. Add the season to `data/titles.json` and a stop to `data/timeline.json`.
-2. Run `python3 tools/build_catalog.py`. It stops with a message if a title is missing from the timeline or listed twice.
+1. Add the season to `data/titles.json` a stop to `data/timeline.json` and synopses to `data/synopses.json`.
+2. Run `python3 tools/build_catalog.py`. It stops with a message if a title is missing from the timeline, listed twice or has no synopsis.
 3. Update the totals in `tools/model.test.js`, then run `node --test tools/model.test.js`.
 4. Raise `versionCode` in `app/build.gradle` and push.
 

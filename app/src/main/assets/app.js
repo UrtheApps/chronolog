@@ -79,9 +79,19 @@
   function live(fn) { updaters.push(fn); fn(); }
   function refresh() { updaters.forEach(function (fn) { fn(); }); }
 
+  var rowCount = 0;
   function itemRow(id) {
     var item = model.items[id];
     var code = item.seriesId === "MOV" ? catalog.timeline[model.stopOf[id]].year : item.code;
+    var key = "s-" + (++rowCount);
+    var about = el("p", { class: "about", id: key, hidden: true, text: catalog.synopses[id] });
+    var more = el("button", {
+      type: "button", class: "more", "aria-expanded": "false", "aria-controls": key, "aria-label": "Synopsis of " + item.title,
+      onclick: function () {
+        about.hidden = !about.hidden;
+        more.setAttribute("aria-expanded", !about.hidden);
+      }
+    }, el("span", { class: "chev", "aria-hidden": "true" }));
     var row = el("button", {
       type: "button", class: "item", role: "checkbox",
       onclick: function () { change([id], !model.isWatched(id)); }
@@ -90,7 +100,7 @@
       el("span", { class: "item-title", text: item.title }),
       el("span", { class: "code", text: code }));
     live(function () { row.setAttribute("aria-checked", model.isWatched(id)); });
-    return row;
+    return el("div", { class: "entry" }, row, more, about);
   }
 
   function fold(key, ids, head, note, startOpen) {
@@ -211,6 +221,7 @@
         el("h2", { text: "Up next" }),
         el("p", { class: "next-title", text: item.title }),
         el("p", { class: "next-meta", text: (item.seriesId === "MOV" ? "Movie" : item.series + ", " + item.code) + ". Set in " + stop.year + "." }),
+        el("p", { class: "next-about", text: catalog.synopses[id] }),
         el("div", { class: "actions" },
           el("button", { type: "button", class: "primary", text: "Mark watched",
             onclick: function () { change([id], true, "Watched " + item.title); } }),

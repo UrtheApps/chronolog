@@ -48,6 +48,7 @@ h2.section { font-size: 20px; margin: 32px 0 8px; }
 .next h2 { color: var(--now); }
 .next-title { font-size: 24px; line-height: 1.2; font-weight: 600; margin: 4px 0; }
 .next-meta { color: var(--muted); margin: 0; }
+.next-about { margin: 10px 0 0; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .primary, .secondary, .jump { --cut: 10px; min-height: 48px; padding: 0 14px; font-weight: 600; display: inline-flex; align-items: center; }
 .primary { background: var(--lit); color: var(--on-lit); clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut)); }
@@ -71,7 +72,10 @@ h2.section { font-size: 20px; margin: 32px 0 8px; }
 
 .fold { border-top: 1px solid var(--off); scroll-margin-top: 8px; }
 .fold-head { grid-template-columns: 1fr auto 14px; }
-.fold-head .chev { grid-column: 3; grid-row: 1; width: 9px; height: 9px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); align-self: start; margin: 8px 0 0 2px; }
+.chev { width: 9px; height: 9px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.more .chev { margin-top: -4px; }
+.more[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; border-color: var(--lit); }
+.fold-head .chev { grid-column: 3; grid-row: 1; align-self: start; margin: 8px 0 0 2px; }
 .fold-head[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 12px; }
 .head { display: flex; flex-direction: column; }
 .year, .label { color: var(--muted); font-size: 14px; }
@@ -89,6 +93,9 @@ h2.section { font-size: 20px; margin: 32px 0 8px; }
 .route .fold.now .year { color: var(--now); }
 
 .item { display: grid; grid-template-columns: 24px 1fr auto; gap: 12px; align-items: center; width: 100%; min-height: 48px; padding: 8px 0; }
+.entry { display: grid; grid-template-columns: 1fr 44px; }
+.more { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-right: -14px; }
+.about { grid-column: 1 / -1; margin: 0 0 12px 36px; color: var(--ink); font-size: 15px; max-width: 34em; }
 .tick { width: 22px; height: 22px; border: 2px solid var(--muted); position: relative; }
 .item[aria-checked="true"] .tick { background: var(--lit); border-color: var(--lit); }
 .item[aria-checked="true"] .tick::after { content: ""; position: absolute; left: 6px; top: 2px; width: 5px; height: 10px; border: solid var(--on-lit); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
